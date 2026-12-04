@@ -1,0 +1,80 @@
+- title: PhD Students
+  members:
+    - name: Dong Qiao
+      background: MSc, Central South University
+      time: Joined Fall 2021
+      output: 2 NeurIPS · 1 AAAI
+    - name: Zhiyu Chen
+      background: MSc, NUS
+      time: Joined Spring 2024
+      output: 1 NeurIPS
+    - name: Feng Xiao
+      background: MEng, Jilin University
+      time: Joined Spring 2024
+      output: 2 NeurIPS · 1 Information Sciences · 2 IEEE TNNLS · 1 KDD
+    - name: Dazhi Fu
+      background: BEng, UESTC
+      time: Joined Fall 2024
+      output: 1 AAAI · 1 ICLR · 1 ICML · 1 KDD
+    - name: Qi Feng
+      background: BSc, HIT-Shenzhen
+      time: Joined Fall 2025
+- title: MPhil Students
+  members:
+    - name: Yani Luo
+    - name: Tianyang Gong
+    - name: Xuyan Liu
+- title: Research Assistants & Visiting Students
+  members:
+    - name: Zeyang Ding
+      background: BSc/MSc, Southern University of Science and Technology
+      output: 2 NeurIPS
+    - name: Zixian Tang
+      background: BSc, Chongqing University
+- title: Graduated Students
+  members:
+    - name: Yan Sun
+      time: '2023'
+      destination: NUS
+      output: 1 TKDD · 1 ICLR Spotlight
+    - name: Yi Han
+      time: '2023'
+      destination: CMU
+    - name: Haokun Zhao
+      time: '2024'
+      destination: UCSD
+    - name: Zixiao Wang
+      time: '2024'
+      destination: UCLA
+      output: 1 NeurIPS
+    - name: Xinxian Ma
+      time: '2025'
+      output: 1 AAAI
+    - name: Ziheng Sun
+      time: '2025'
+      destination: Shenzhen Bay Laboratory
+      output: 1 NeurIPS · 1 ICML · 1 IJCAI
+- title: Former Research Assistants & Visiting Students
+  members:
+    - name: Jinyu Cai
+      time: '2022'
+      output: 1 CVPR · 1 NeurIPS
+    - name: Jiajun Yu
+      time: '2023'
+      output: 1 IJCAI
+    - name: Zhihao Wu
+      time: '2023'
+      output: 1 NeurIPS · 1 IJCAI
+    - name: Zhenhao Jiang
+      time: '2023'
+      output: 1 ICDM
+    - name: Yunhe Zhang
+      time: 2022–2024
+      output: 1 IJCAI · 1 ICLR Spotlight
+    - name: Yangyang Qu
+      time: 2023–2024
+    - name: Ziyan Wang
+      time: 2024–2025
+    - name: Wei Dai
+      time: 2022–2024
+      output: 1 TNNLS · 1 AAAI · 1 ICLR

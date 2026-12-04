@@ -1,0 +1,609 @@
+- id: paper-87
+  year: 2026
+  title: Clustering Graphs Using Minimum Factorization Distance
+  authors: <strong>Jicong Fan</strong>
+  venue: IEEE Transactions on Pattern Analysis and Machine Intelligence 2026
+  pdf: ''
+  feature_order: 3
+  short_venue: IEEE TPAMI 2026
+  summary: Graph clustering based on minimum factorization distance.
+  topic: graph
+- id: paper-88
+  year: 2026
+  title: 'Towards Generalizable Data Valuation: Learning an End-to-end Deep Model to Compute Shapley Values'
+  authors: Zhiyu Chen, <strong>Jicong Fan</strong>*
+  venue: NeurIPS 2026
+  pdf: ''
+- id: paper-89
+  year: 2026
+  title: 'Bridging Graph Worlds: Neural Approximation of Gromov-Wasserstein Distances'
+  authors: Dong Qiao, Chris Ding, <strong>Jicong Fan</strong>*
+  venue: NeurIPS 2026
+  pdf: ''
+- id: paper-90
+  year: 2026
+  title: Sample Transform Cost-Based Training-Free Hallucination Detector for Large Language Models
+  authors: Zeyang Ding, Xinglin Hu, <strong>Jicong Fan</strong>*
+  venue: NeurIPS 2026
+  pdf: ''
+  feature_order: 4
+  short_venue: NeurIPS 2026
+  summary: Training-free detection of hallucinations in large language models.
+  topic: anomaly
+- id: paper-91
+  year: 2026
+  title: Grounded or Fabricated? Unsupervised Detection of LLM Hallucinations via Contextualized Influence on Response
+    Embeddings
+  authors: Zeyang Ding, Feng Xiao, <strong>Jicong Fan</strong>*
+  venue: NeurIPS 2026
+  pdf: ''
+- id: paper-92
+  year: 2026
+  title: 'Detection through Imputation: One Stone, Two Birds, for Incomplete Data Anomaly Detection'
+  authors: Jirui Dai, Feng Xiao, Youqing Wang, <strong>Jicong Fan</strong>*
+  venue: IEEE Transactions on Industrial Informatics 2026
+  pdf: ''
+- id: paper-93
+  year: 2026
+  title: 'Text-ADBench: Text Anomaly Detection Benchmark Based on LLM Embeddings'
+  authors: Feng Xiao, <strong>Jicong Fan</strong>*
+  venue: IEEE Transactions on Neural Networks and Learning Systems 2026
+  pdf: https://arxiv.org/pdf/2507.12295
+- id: paper-94
+  year: 2026
+  title: 'CLUBench: A Clustering Benchmark'
+  authors: Feng Xiao, Dazhi Fu, Chris Ding, <strong>Jicong Fan</strong>*
+  venue: KDD 2026
+  pdf: https://openreview.net/pdf?id=hBvjNfaYbV
+- id: paper-1
+  year: 2026
+  title: An Interdisciplinary and Cross-Task Review on Missing Data Imputation
+  authors: <strong>Jicong Fan</strong>
+  venue: 'Foundations and Trends in Signal Processing (2026) 20 (3): 185–317'
+  pdf: https://arxiv.org/pdf/2511.01196
+- id: paper-2
+  year: 2026
+  title: Noise-Robust Density Estimation for Tabular Data Anomaly Detection
+  authors: Dazhi Fu, Zhao Zhang, <strong>Jicong Fan</strong>*
+  venue: ICML 2026
+  pdf: https://openreview.net/pdf?id=S51EtVGlui
+- id: paper-3
+  year: 2026
+  title: Learnable Kernel Density Estimation for Graphs and Its Application to Graph-Level Anomaly Detection
+  authors: Xudong Wang, Ziheng Sun, Chris Ding, <strong>Jicong Fan</strong>*
+  venue: ICML 2026
+  pdf: https://openreview.net/pdf?id=G1M4rBPtlP
+- id: paper-4
+  year: 2026
+  title: Subject Information Extraction for Novelty Detection with Domain Shifts
+  authors: Yangyang Qu, Dazhi Fu, <strong>Jicong Fan</strong>*
+  venue: PAKDD 2026
+  pdf: ''
+- id: paper-5
+  year: 2026
+  title: 'Foundation Model-energized Anomaly Detection and Outlier Detection: A Survey'
+  authors: Feng Xiao, <strong>Jicong Fan</strong>*
+  venue: PAKDD 2026
+  pdf: /papers/pakdd2026_fm.pdf
+- id: paper-6
+  year: 2026
+  title: Evaluation Metrics for Data Valuation Methods
+  authors: Zhiyu Chen, <strong>Jicong Fan</strong>*
+  venue: PAKDD 2026
+  pdf: /papers/pakdd2026_eva.pdf
+- id: paper-7
+  year: 2026
+  title: 'UniOD: A Universal Model for Outlier Detection across Diverse Domains'
+  authors: Dazhi Fu, <strong>Jicong Fan</strong>*
+  venue: ICLR 2026
+  pdf: https://openreview.net/pdf?id=Eu25AOvORb
+  feature_order: 1
+  short_venue: ICLR 2026
+  summary: Universal outlier detection across heterogeneous data domains.
+  topic: anomaly
+- id: paper-8
+  year: 2026
+  title: 'AutoDV: An End-to-End Deep Learning Model for High-Dimensional Data Visualization'
+  authors: Wei Dai, <strong>Jicong Fan</strong>*
+  venue: ICLR 2026
+  pdf: https://openreview.net/pdf?id=vaflHrZhlY
+  feature_order: 6
+  short_venue: ICLR 2026
+  summary: End-to-end learning for high-dimensional data visualization.
+  topic: representation
+- id: paper-9
+  year: 2026
+  title: 'BOGK: Bayesian Optimization-Driven Graph Kernel Ensemble for Graph-level Clustering'
+  authors: Chao Ouyang, Haijun Zhang*, <strong>Jicong Fan</strong>*
+  venue: IEEE TKDE 2026
+  pdf: ''
+- id: paper-10
+  year: 2025
+  title: Fairness-aware Anomaly Detection via Fair Projection
+  authors: Feng Xiao, Xiaoying Tang, <strong>Jicong Fan</strong>*
+  venue: NeurIPS 2025
+  pdf: https://openreview.net/pdf?id=gjjsDmlQRW
+- id: paper-11
+  year: 2025
+  title: 'discDC: Unsupervised Discriminative Deep Image Clustering via Confidence-Driven Self-Labeling'
+  authors: Jinyu Cai, Wenzhong Guo, Yunhe Zhang, <strong>Jicong Fan</strong>*
+  venue: Pattern Recognition, 2025
+  pdf: ''
+- id: paper-12
+  year: 2025
+  title: Semi-Supervised Anomaly Detection Using Restricted Distribution Transformation
+  authors: Feng Xiao, Youqing Wang, S Joe Qin, <strong>Jicong Fan</strong>*
+  venue: IEEE TNNLS, 2025
+  pdf: https://ieeexplore.ieee.org/document/11071974
+- id: paper-13
+  year: 2025
+  title: Self-Discriminative Modeling for Anomalous Graph Detection
+  authors: Jinyu Cai, Yunhe Zhang, <strong>Jicong Fan</strong>*
+  venue: ICML 2025
+  pdf: https://arxiv.org/pdf/2310.06261
+- id: paper-14
+  year: 2025
+  title: Graph Minimum Factorization Distance and Its Application to Large-Scale Graph Data Clustering
+  authors: <strong>Jicong Fan</strong>
+  venue: ICML 2025
+  pdf: https://openreview.net/pdf?id=hyPWP38j5k
+- id: paper-15
+  year: 2025
+  title: Explainable Graph Representation Learning via Graph Pattern Analysis
+  authors: Xudong Wang, Ziheng Sun, Chris Ding, <strong>Jicong Fan</strong>*
+  venue: IJCAI 2025
+  pdf: ''
+- id: paper-16
+  year: 2025
+  title: 'AutoUAD: Hyper-parameter Optimization for Unsupervised Anomaly Detection'
+  authors: Wei Dai, <strong>Jicong Fan</strong>*
+  venue: ICLR 2025
+  pdf: https://openreview.net/pdf?id=ErQPdaD5wJ
+  feature_order: 2
+  short_venue: ICLR 2025
+  summary: Automating model selection and hyperparameter optimization without anomaly labels.
+  topic: anomaly
+- id: paper-17
+  year: 2025
+  title: Non-Convex Tensor Recovery from Local Measurements
+  authors: Tongle Wu, Ying Sun*, <strong>Jicong Fan</strong>*
+  venue: AAAI 2025
+  pdf: https://arxiv.org/pdf/2412.17281
+- id: paper-18
+  year: 2025
+  title: Multi-Subspace Matrix Recovery from Permuted Data
+  authors: Liangqi Xie, <strong>Jicong Fan</strong>*
+  venue: AAAI 2025
+  pdf: https://arxiv.org/pdf/2412.12931
+- id: paper-19
+  year: 2025
+  title: Federated t-SNE and UMAP for Distributed Data Visualization
+  authors: Dong Qiao(co-first author), Xinxian Ma(co-first author), <strong>Jicong Fan</strong>*
+  venue: AAAI 2025
+  pdf: https://arxiv.org/pdf/2412.13495
+- id: paper-20
+  year: 2025
+  title: Unsupervised Anomaly Detection for Tabular Data Using Noise Evaluation
+  authors: Wei Dai, Kai Hwang, <strong>Jicong Fan</strong>*
+  venue: AAAI 2025
+  pdf: https://arxiv.org/pdf/2412.11461
+- id: paper-21
+  year: 2024
+  title: Smooth Tensor Product for Tensor Completion
+  authors: Tongle Wu, <strong>Jicong Fan</strong>*
+  venue: IEEE Transactions on Image Processing, 2024
+  pdf: https://ieeexplore.ieee.org/document/10750255
+- id: paper-22
+  year: 2024
+  title: Generative Adversarial Learning for Missing Data Imputation
+  authors: Xinyang Wang, Hongyu Chen, Jiayu Zhang, <strong>Jicong Fan</strong>*
+  venue: Neural Computing and Applications, 2024
+  pdf: ''
+- id: paper-23
+  year: 2024
+  title: 'Graph Classification via Reference Distribution Learning: Theory and Practice'
+  authors: Zixiao Wang, <strong>Jicong Fan</strong>*
+  venue: NeurIPS 2024
+  pdf: https://arxiv.org/pdf/2408.11370
+- id: paper-24
+  year: 2024
+  title: Unsupervised Anomaly Detection in The Presence of Missing Values
+  authors: Feng Xiao, <strong>Jicong Fan</strong>*
+  venue: NeurIPS 2024
+  pdf: https://openreview.net/pdf?id=AoEeBqP8AD
+- id: paper-25
+  year: 2024
+  title: 'DifFaiRec: Generative Fair Recommender with Conditional Diffusion Mode'
+  authors: Zhenhao Jiang, <strong>Jicong Fan</strong>*
+  venue: ICDM 2024
+  pdf: ''
+- id: paper-26
+  year: 2024
+  title: Unsupervised Anomaly Detection Using Inverse Generative Adversarial Network
+  authors: Feng Xiao, Jianfeng Zhou, Kunpeng Han, Haoyuan Hu, <strong>Jicong Fan</strong>*
+  venue: Information Sciences, 2024
+  pdf: ''
+- id: paper-27
+  year: 2024
+  title: Learning Graph Representation via Graph Entropy Maximization
+  authors: Ziheng Sun, Xudong Wang, Chris Ding, <strong>Jicong Fan</strong>*
+  venue: ICML 2024
+  pdf: https://openreview.net/pdf?id=xwOENWCo46
+- id: paper-28
+  year: 2024
+  title: Kernel Readout for Graph Neural Networks
+  authors: Jiajun Yu, Zhihao Wu, Adele Jia*, Jinyu Cai, <strong>Jicong Fan</strong>*
+  venue: IJCAI 2024
+  pdf: ''
+- id: paper-29
+  year: 2024
+  title: Dual Contrastive Graph-Level Clustering with Multiple Cluster Perspectives Alignment
+  authors: Jinyu Cai, Yunhe Zhang, <strong>Jicong Fan</strong>, Yali Du, Wenzhong Guo
+  venue: IJCAI 2024
+  pdf: ''
+- id: paper-30
+  year: 2024
+  title: 'LG-FGAD: An Effective Federated Graph Anomaly Detection Framework'
+  authors: Jinyu Cai, Yunhe Zhang, <strong>Jicong Fan</strong>*, See Kiong Ng
+  venue: IJCAI 2024
+  pdf: ''
+- id: paper-31
+  year: 2024
+  title: Deep Graph-Level Clustering Using Pseudo-Label-Guided Mutual Information Maximization Network
+  authors: Jinyu Cai, Yi Han, Wenzhong Guo*, <strong>Jicong Fan</strong>*
+  venue: Neural Computing and Applications. 2024
+  pdf: ''
+- id: paper-32
+  year: 2024
+  title: 'MMD Graph Kernel: Effective Metric Learning for Graphs via Maximum Mean Discrepancy'
+  authors: Yan Sun, <strong>Jicong Fan</strong>*
+  venue: ICLR 2024 (Spotlight, 5% acceptance rate)
+  pdf: https://openreview.net/pdf?id=GZ6AcZwA8r
+  feature_order: 5
+  short_venue: ICLR 2024 · Spotlight
+  summary: Learning graph metrics through maximum mean discrepancy.
+  topic: graph
+- id: paper-33
+  year: 2024
+  title: Deep Orthogonal Hypersphere Compression for Anomaly Detection
+  authors: Yunhe Zhang, Yan Sun, Jinyu Cai, <strong>Jicong Fan</strong>*
+  venue: ICLR 2024 (Spotlight, 5% acceptance rate)
+  pdf: https://openreview.net/pdf?id=cJs4oE4m9Q
+- id: paper-34
+  year: 2024
+  title: 'Neuron-Enhanced AutoEncoder Matrix Completion and Collaborative Filtering: Theory and Practice'
+  authors: <strong>Jicong Fan</strong>, Rui Chen, Zhao Zhang, Chris Ding
+  venue: ICLR 2024
+  pdf: https://openreview.net/pdf?id=kPrxk6tUcg
+- id: paper-35
+  year: 2024
+  title: Morphological and genetic decoding shows heterogeneous patterns of brain aging in chronic musculoskeletal pain
+  authors: Lei Zhao, Jiao Liu, Wenhui Zhao, Jie Chen, <strong>Jicong Fan</strong>, Tian Ge, Yiheng Tu
+  venue: Nature Mental Health. 2024
+  pdf: ''
+- id: paper-36
+  year: 2024
+  title: 'G3DC: a Gene-Graph-Guided selective Deep Clustering method for single-cell RNA-seq data'
+  authors: Shuqing He, <strong>Jicong Fan</strong>*, Tianwei Yu*
+  venue: Big Data Mining and Analytics. 2024. 10.26599/BDMA.2024.9020011
+  pdf: ''
+- id: paper-37
+  year: 2024
+  title: Dense projection for Anomaly Detection
+  authors: Dazhi Fu, Zhao Zhang, <strong>Jicong Fan</strong>*
+  venue: AAAI 2024
+  pdf: https://ojs.aaai.org/index.php/AAAI/article/view/28682
+- id: paper-38
+  year: 2023
+  title: Lovász Principle for Unsupervised Graph Representation Learning
+  authors: Ziheng Sun, Chris Ding, <strong>Jicong Fan</strong>*
+  venue: NeurIPS 2023
+  pdf: https://proceedings.neurips.cc/paper_files/paper/2023/file/b61da4f02b271cb7b5e3d538e2b78fb9-Paper-Conference.pdf
+- id: paper-39
+  year: 2023
+  title: Graph Convolutional Kernel Machine versus Graph Convolutional Networks
+  authors: Zhihao Wu, Zhao Zhang, <strong>Jicong Fan</strong>*
+  venue: NeurIPS 2023
+  pdf: https://proceedings.neurips.cc/paper_files/paper/2023/file/3ec6c6fc9065aa57785eb05dffe7c3db-Paper-Conference.pdf
+- id: paper-40
+  year: 2023
+  title: Federated Spectral Clustering via Secure Similarity Reconstruction
+  authors: Dong Qiao, Chris Ding, <strong>Jicong Fan</strong>*
+  venue: NeurIPS 2023
+  pdf: https://proceedings.neurips.cc/paper_files/paper/2023/file/b6cd2650926d332c86a84c48529cc421-Paper-Conference.pdf
+- id: paper-41
+  year: 2023
+  title: Boosting Spectral Clustering on Incomplete Data via Kernel Correction and Affinity Learning
+  authors: Fangchen Yu, Runze Zhao, Zhan Shi, Yiwen Lu, <strong>Jicong Fan</strong>, Yicheng Zeng, Jianfeng Mao, Wenye
+    Li
+  venue: NeurIPS 2023
+  pdf: ''
+- id: paper-42
+  year: 2023
+  title: Deep Learning Model Compression with Rank Reduction in Tensor Decomposition
+  authors: Wei Dai, <strong>Jicong Fan</strong>, Yiming Miao, Kai Hwang
+  venue: IEEE TNNLS, 2023
+  pdf: ''
+- id: paper-43
+  year: 2023
+  title: Euclidean-Norm-Induced Schatten-p Quasi-Norm Regularization for Low-Rank Tensor Completion and Tensor Robust
+    Principal Component Analysis
+  authors: <strong>Jicong Fan</strong>, Lijun Ding, Chengrun Yang, Zhao Zhang, Madeleine Udell
+  venue: Transactions on Machine Learning Research. January 2023
+  pdf: https://openreview.net/pdf?id=Grhi800jVz
+- id: paper-44
+  year: 2023
+  title: Laplacian-based Cluster-Contractive t-SNE for High Dimensional Data Visualization
+  authors: Yan Sun, Yi Han, <strong>Jicong Fan</strong>*
+  venue: ACM Transactions on Knowledge Discovery from Data. 2023
+  pdf: https://arxiv.org/pdf/2207.12214.pdf
+- id: paper-45
+  year: 2023
+  title: Decoupled Cross-Scale Cross-View Interaction for Stereo Image Enhancement in the Dark
+  authors: Huan Zheng, Zhao Zhang, <strong>Jicong Fan</strong>, Richang Hong, Yi Yang, Shuicheng Yan
+  venue: ACM Multimedia 2023
+  pdf: ''
+- id: paper-46
+  year: 2023
+  title: 'FCBoost-Net: A Generative Network for Synthesizing Multiple Collocated Outfits via Fashion Compatibility Boosting'
+  authors: Dongliang Zhou, Haijun Zhang, Jianghong Ma, <strong>Jicong Fan</strong>, Zhao Zhang
+  venue: ACM Multimedia 2023
+  pdf: ''
+- id: paper-47
+  year: 2023
+  title: 'FashionDiff: A Controllable Diffusion Model Using Pairwise Fashion Elements for Intelligent Design'
+  authors: Han Yan, Haijun Zhang, Xiangyu Mu, <strong>Jicong Fan</strong>, Zhao Zhang
+  venue: ACM Multimedia 2023
+  pdf: ''
+- id: paper-48
+  year: 2023
+  title: 'InspirNET: An Unsupervised Generative Adversarial Network with Controllable Fine-grained Texture Disentanglement
+    for Fashion Generation'
+  authors: Han Yan, Haijun Zhang, Jie Hou, <strong>Jicong Fan</strong>, Zhao Zhang
+  venue: ACM Multimedia 2023
+  pdf: ''
+- id: paper-49
+  year: 2023
+  title: Long-range zero-shot generative deep network quantization
+  authors: Yan Luo, Yangcheng Gao, Zhao Zhang*, <strong>Jicong Fan</strong>*, Haijun Zhang, Mingliang Xu
+  venue: Neural Networks, 2023,166:683-691
+  pdf: ''
+- id: paper-50
+  year: 2023
+  title: 'Arbitrary Virtual Try-on Network: Characteristics Representation and Trade-off between Body and Clothing'
+  authors: Yu Liu, Mingbo Zhao, Zhao Zhang, <strong>Jicong Fan</strong>, Yang Lou, Shuicheng Yan
+  venue: ICLR 2023
+  pdf: ''
+- id: paper-51
+  year: 2022
+  title: Low-Rank Tensor Completion Based on Self-Adaptive Learnable Transforms
+  authors: Tongle Wu, Bin Gao, <strong>Jicong Fan</strong>, Jize Xue, and W. L. Woo
+  venue: IEEE TNNLS 2022
+  pdf: ''
+- id: paper-52
+  year: 2022
+  title: Multi-Mode Deep Matrix and Tensor Factorization
+  authors: <strong>Jicong Fan</strong>
+  venue: ICLR 2022
+  pdf: https://openreview.net/pdf?id=6YVIk0sAkF_
+- id: paper-53
+  year: 2022
+  title: Dynamic Nonlinear Matrix Completion for Time-Varying Data Imputation
+  authors: <strong>Jicong Fan</strong>
+  venue: In The Thirty-Six AAAI Conference on Artificial Intelligence (AAAI-22), February 2022. (acceptance rate=15%)
+  pdf: https://ojs.aaai.org/index.php/AAAI/article/view/20612
+- id: paper-54
+  year: 2022
+  title: A Simple Approach to Automated Spectral Clustering
+  authors: <strong>Jicong Fan</strong>, Yiheng Tu, Zhao Zhang, Mingbo Zhao, Haijun Zhang
+  venue: NeurIPS 2022
+  pdf: https://proceedings.neurips.cc/paper_files/paper/2022/file/407fb8c5f3fda374c57d1bb18313ea5d-Paper-Conference.pdf
+  feature_order: 7
+  short_venue: NeurIPS 2022
+  summary: Automating spectral clustering and its parameter selection.
+  topic: representation
+- id: paper-55
+  year: 2022
+  title: Perturbation Learning Based Anomaly Detection
+  authors: Jinyu Cai, <strong>Jicong Fan</strong>*
+  venue: NeurIPS 2022
+  pdf: https://proceedings.neurips.cc/paper_files/paper/2022/file/5c261ccdc44fbd32fbb344fa578a1844-Paper-Conference.pdf
+- id: paper-56
+  year: 2022
+  title: Kernel Based Statistical Process Monitoring and Fault Detection in the Presence of Missing Data
+  authors: <strong>Jicong Fan</strong>*, Tommy WS Chow, S Joe Qin
+  venue: IEEE Transactions on Industrial Informatics, vol. 18, no.7, pp. 4477-4487, July 2022
+  pdf: https://ieeexplore.ieee.org/abstract/document/9568741/
+- id: paper-57
+  year: 2022
+  title: The neurophysiology of the intervention strategies of Awareness Training Program on emotion regulation
+  authors: Junling Gao, Hang Kin Leung, <strong>Jicong Fan</strong>, Bonnie Wai Yan Wu, Hin Hung Sik
+  venue: Frontiers in Psychology, 2022.07
+  pdf: ''
+- id: paper-58
+  year: 2022
+  title: 'FineFormer: Fine-Grained Adaptive Object Transformer for Image Captioning'
+  authors: Wang Bo, Zhang Zhao, <strong>Jicong Fan</strong>, Mingbo Zhao, and Mingliang Xu
+  venue: ICDM 2022
+  pdf: ''
+- id: paper-59
+  year: 2022
+  title: Robust Attention Deraining Network for Synchronous Rain Streaks and Raindrops Removal
+  authors: Yanyan Wei, Zhao Zhang*, Mingliang Xu, Richang Hong, <strong>Jicong Fan</strong>*, Shuicheng Yan
+  venue: ACM Multimedia 2022
+  pdf: ''
+- id: paper-60
+  year: 2022
+  title: Efficient Deep Embedded Subspace Clustering
+  authors: Jinyu Cai, <strong>Jicong Fan</strong>*, Wenzhong Guo, Shiping Wang, Yunhe Zhang, Zhao Zhang
+  venue: CVPR 2022
+  pdf: https://openaccess.thecvf.com/content/CVPR2022/papers/Cai_Efficient_Deep_Embedded_Subspace_Clustering_CVPR_2022_paper.pdf
+- id: paper-61
+  year: 2021
+  title: Large-Scale Subspace Clustering via k-Factorization
+  authors: <strong>Jicong Fan</strong>
+  venue: KDD'21 (The 27th ACM SIGKDD Conference on Knowledge Discovery and Data Mining). 2021. (acceptance rate=15.4%)
+  pdf: https://dl.acm.org/doi/pdf/10.1145/3447548.3467267
+- id: paper-62
+  year: 2021
+  title: Robust Non-Linear Matrix Factorization for Dictionary Learning, Denoising, and Clustering
+  authors: <strong>Jicong Fan</strong>*, Chengrun Yang, Madeleine Udell
+  venue: 'IEEE Transactions on Signal Processing, 2021(69): 1755-1770'
+  pdf: https://ieeexplore.ieee.org/abstract/document/9366807
+- id: paper-63
+  year: 2021
+  title: 'Robust Low-rank Deep Feature Recovery in CNNs: Toward Low Information Loss and Fast Convergence'
+  authors: Jiahuan Ren, Zhao Zhang, <strong>Jicong Fan</strong>, Haijun Zhang, Mingliang Xu, and Meng Wang
+  venue: ICDM'21 (21st IEEE International Conference on Data Mining). 2021. (acceptance rate=9.9%, regular paper)
+  pdf: ''
+- id: paper-64
+  year: 2021
+  title: A scalable sub-graph regularization for efficient content based image retrieval with long-term relevance feedback
+    enhancement
+  authors: M. Zhao, J. Liu, Z. Zhang, <strong>J. Fan</strong>
+  venue: 'Knowledge-based systems, 2021(212): 106505'
+  pdf: ''
+- id: paper-65
+  year: 2020
+  title: 'AutoML Pipeline Selection: Efficient Navigation of the Combinatorial Space'
+  authors: Chengrun Yang, <strong>Jicong Fan</strong>, Ziyang Wu and Madeleine Udell
+  venue: KDD'20 (The 26th ACM SIGKDD Conference on Knowledge Discovery and Data Mining). 2020. (acceptance rate=16.9%)
+  pdf: ''
+- id: paper-66
+  year: 2020
+  title: Polynomial matrix completion for missing data imputation and transductive learning
+  authors: <strong>Jicong Fan</strong>, Yuqian Zhang, Madeleine Udell
+  venue: In The Thirty-Fourth AAAI Conference on Artificial Intelligence (AAAI-20), February 2020. Oral Presentation
+    (acceptance rate=6%)
+  pdf: https://ojs.aaai.org/index.php/AAAI/article/view/5796
+- id: paper-67
+  year: 2020
+  title: Exactly robust kernel principal component analysis
+  authors: <strong>Jicong Fan</strong>, Tommy W.S. Chow*
+  venue: IEEE Transactions on Neural Networks and Learning Systems, 2020, 31(3):749-761
+  pdf: https://ieeexplore.ieee.org/abstract/document/8701558
+- id: paper-68
+  year: 2020
+  title: Matrix completion by sparse factorization solved by accelerated proximal alternating linearized minimization
+  authors: <strong>Jicong Fan</strong>*, Mingbo Zhao, Tommy W.S. Chow
+  venue: IEEE Transactions on Big Data, 2020, 6(1):119-130
+  pdf: ''
+- id: paper-69
+  year: 2019
+  title: Factor group sparse regularization for efficient low-rank matrix recovery
+  authors: <strong>Jicong Fan</strong>, Lijun Ding, Yudong Chen, Madeleine Udell
+  venue: In The Thirty-third Conference on Neural Information Processing Systems (NeurIPS), December 2019. (acceptance
+    rate=21.1%)
+  pdf: https://proceedings.neurips.cc/paper/2019/file/0fc170ecbb8ff1afb2c6de48ea5343e7-Paper.pdf
+  feature_order: 8
+  short_venue: NeurIPS 2019
+  summary: Efficient low-rank matrix recovery through factor-group sparsity.
+  topic: matrix
+- id: paper-70
+  year: 2019
+  title: Online high-rank matrix completion
+  authors: <strong>Jicong Fan</strong>, Madeleine Udell
+  venue: In The IEEE Conference on Computer Vision and Pattern Recognition (CVPR), June 2019. Oral Presentation (acceptance
+    rate=5.6%)
+  pdf: https://openaccess.thecvf.com/content_CVPR_2019/papers/Fan_Online_High_Rank_Matrix_Completion_CVPR_2019_paper.pdf
+- id: paper-71
+  year: 2019
+  title: Fault detection for bearings using multivariate statistical process control
+  authors: Xiaohang Jin, <strong>Jicong Fan</strong>*, Tommy W.S. Chow
+  venue: IEEE Transactions on Instrumentation and Measurement, vol. 68, no. 9, pp. 3128-3136, Sept. 2019
+  pdf: ''
+- id: paper-72
+  year: 2018
+  title: Accelerated low-rank representation for subspace clustering and semi-supervised classification on large-scale
+    data
+  authors: <strong>Jicong Fan</strong>*, Zhaoyang Tian, Mingbo Zhao, Tommy W.S. Chow
+  venue: 'Neural Networks, 2018, 100: 39-48'
+  pdf: ''
+- id: paper-73
+  year: 2018
+  title: Matrix completion by deep matrix factorization
+  authors: <strong>Jicong Fan</strong>*, Jieyu Cheng
+  venue: 'Neural Networks, 2018, 98: 34-41'
+  pdf: ''
+- id: paper-74
+  year: 2018
+  title: Nonlinear dimensionality reduction for data with disconnected neighborhood graph
+  authors: <strong>Jicong Fan</strong>, Tommy W.S. Chow, Mingbo Zhao, John K.L. Ho
+  venue: 'Neural Processing Letters, 2018, 47: 697–716'
+  pdf: ''
+- id: paper-75
+  year: 2018
+  title: Nonlinear matrix completion
+  authors: <strong>Jicong Fan</strong>, Tommy W.S. Chow*
+  venue: 'Pattern Recognition, 2018, 77: 378-394'
+  pdf: ''
+- id: paper-76
+  year: 2017
+  title: Matrix completion by least-square, low-rank, and sparse self-representations
+  authors: <strong>Jicong Fan</strong>, Tommy W.S. Chow*
+  venue: 'Pattern Recognition, 2017, 71: 290-305'
+  pdf: ''
+- id: paper-77
+  year: 2017
+  title: Deep learning based matrix completion
+  authors: <strong>Jicong Fan</strong>*, Tommy W.S. Chow
+  venue: 'Neurocomputing, 2017, 266: 540-549'
+  pdf: ''
+- id: paper-78
+  year: 2017
+  title: Sparse subspace clustering for data with missing entries and high-rank matrix completion
+  authors: <strong>Jicong Fan</strong>, Tommy W.S. Chow*
+  venue: 'Neural Networks, 2017, 93: 36-44'
+  pdf: ''
+- id: paper-79
+  year: 2017
+  title: AutoEncoder based High-dimensional Data Fault Detection System
+  authors: <strong>Jicong Fan</strong>, Wei Wang, Haijun Zhang
+  venue: IEEE 15-th International Conference on Industrial Informatics, INDIN 2017, pp.1001-1006, Emden, Germany
+  pdf: ''
+- id: paper-80
+  year: 2016
+  title: Entrainment of chaotic activities in brain and heart during MBSR mindfulness training
+  authors: Junling Gao, <strong>Jicong Fan</strong>, Bonnie Wai Yan Wu, Zhiguo Zhang, Chunqi Chang, Yeung-Sam Hung, Peter
+    Chin Wan Fung, Hin hung Sik
+  venue: 'Neuroscience letters, 2016, 616: 218-223'
+  pdf: ''
+- id: paper-81
+  year: 2016
+  title: Repetitive religious chanting modulates the late-stage brain response to fear-and stress-provoking pictures
+  authors: Junling Gao, <strong>Jicong Fan</strong>, Bonnie W Wu, Georgios T Halkias, Maggie Chau, Peter C Fung, Chunqi
+    Chang, Zhiguo Zhang, Yeung-Sam Hung, Hinhung Sik
+  venue: 'Frontiers in Psychology, 2016, 7: 2055'
+  pdf: ''
+- id: paper-82
+  year: 2014
+  title: Age-related changes of EEG and its source in resting state
+  authors: <strong>Jicong Fan</strong>, RT Cheung, LW Chu, Peter Chin Wan Fung, CQ Chang, HH Sik, MM Zhang, BJ Xie, Yeung
+    Sam Hung, JL Gao
+  venue: International Conference on Digital Signal Processing, 2014, Hong Kong
+  pdf: ''
+- id: paper-83
+  year: 2014
+  title: Fault detection and diagnosis of non-linear non-Gaussian dynamic processes using kernel dynamic independent
+    component analysis
+  authors: <strong>Jicong Fan</strong>, Youqing Wang
+  venue: 'Information Sciences, 2014, 259: 369-379'
+  pdf: ''
+- id: paper-84
+  year: 2014
+  title: Online monitoring of nonlinear multivariate industrial process using filtering KICA-PCA
+  authors: <strong>Jicong Fan</strong>, S. Joe Qin, Youqing Wang
+  venue: 'Control Engineering Practice, 2014, 22: 205-216'
+  pdf: ''
+- id: paper-85
+  year: 2014
+  title: Online monitoring of multivariate processes using higher-order cumulants analysis
+  authors: Youqing Wang, <strong>Jicong Fan</strong> Yuan Yao
+  venue: 'Industrial and Engineering Chemistry Research. 2014, 53 (11): 4328-4338'
+  pdf: ''
+- id: paper-86
+  year: 2013
+  title: Combined indices for ICA and their applications to multivariate process fault diagnosis
+  authors: <strong>Jicong Fan</strong>, Youqing Wang, S. Joe Qin
+  venue: 'Acta Automatic Sinica, 2013, 39(5): 494-501'
+  pdf: ''

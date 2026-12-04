@@ -1,14 +1,12 @@
-# main links links
-main:
-  - title: "Publications"
-    url: /publications/
-
-  - title: "Research"
-    url: /research/    
-
-  - title: "Teaching"
-    url: /teaching/
-
-  - title: "Students"
-    url: /students/
-
+- title: Home
+  url: /
+- title: Research
+  url: /research/
+- title: Publications
+  url: /publications/
+- title: People
+  url: /people/
+- title: Teaching
+  url: /teaching/
+- title: Open Positions
+  url: /openings/
