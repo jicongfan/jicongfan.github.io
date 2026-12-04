@@ -1,0 +1,72 @@
+---
+layout: faculty
+title: Jicong Fan
+redirect_from:
+  - /about/
+  - /about.html
+---
+<section class="hero" aria-labelledby="home-name">
+  <div class="portrait-wrap">
+    <img class="portrait" src="{{ '/images/profile.png' | relative_url }}" alt="Portrait of Jicong Fan" width="1037" height="1036">
+    <div class="portrait-caption">Shenzhen, China</div>
+  </div>
+  <div class="hero-main">
+    <p class="eyebrow">Faculty · School of Data Science</p>
+    <h1 id="home-name">Jicong Fan <span lang="zh-CN" class="chinese-name">樊继聪</span></h1>
+    <p class="role">Assistant Professor · The Chinese University of Hong Kong, Shenzhen</p>
+    <p class="mission">Machine learning for complex, heterogeneous, and imperfect data.</p>
+    <p>I develop theoretically grounded and practical algorithms for machine learning, particularly unsupervised learning, anomaly detection, graph learning, and robust matrix and tensor methods.</p>
+    <div class="profile-links">
+      <a class="button primary" href="{{ site.author.scholar }}">Google Scholar ↗</a>
+      <a class="button" href="{{ site.author.github }}">GitHub ↗</a>
+      <a class="button" href="{{ site.author.university }}">University profile ↗</a>
+      <a class="button" href="{{ '/cv/' | relative_url }}">Academic profile</a>
+      <a class="button" href="mailto:{{ site.author.email }}">Email</a>
+    </div>
+  </div>
+</section>
+<section class="research-intro" aria-label="Research interests">
+  <div class="section-heading"><h2>Research</h2><a href="{{ '/research/' | relative_url }}">Research overview →</a></div>
+  <div class="research-grid">
+    <a class="research-card" href="{{ '/research/#anomaly' | relative_url }}"><span class="card-index">01</span><h3>Generalizable Anomaly Detection</h3><p>Unsupervised detection, cross-domain generalization, and learning with incomplete data.</p></a>
+    <a class="research-card" href="{{ '/research/#graph' | relative_url }}"><span class="card-index">02</span><h3>Graph Learning &amp; Structural Representation</h3><p>Graph distances, kernels, representation learning, and graph-level analysis.</p></a>
+    <a class="research-card" href="{{ '/research/#representation' | relative_url }}"><span class="card-index">03</span><h3>Unsupervised Learning &amp; Data Representation</h3><p>Clustering, manifold learning, visualization, and automated machine learning.</p></a>
+    <a class="research-card" href="{{ '/research/#matrix' | relative_url }}"><span class="card-index">04</span><h3>Robust Matrix &amp; Tensor Learning</h3><p>Low-rank modeling, missing data imputation, and robust recovery.</p></a>
+  </div>
+</section>
+<section class="news-section">
+  <div class="section-heading"><h2>Recent News</h2></div>
+  <ul class="news-list">
+    <li><time datetime="2026-11">Nov 2026</time><span>Co-organized the <a href="https://researchyes.github.io/ICDM2026-Workshop-LLMTenA/">LLMTenA workshop</a> at ICDM 2026 in Shenyang.</span></li>
+    <li><time datetime="2026">2026</time><span>Four papers at NeurIPS 2026, on data valuation, graph distances, and hallucination detection; new work in IEEE TPAMI, ICML, ICLR and KDD.</span></li>
+    <li><time datetime="2026-06">Jun 2026</time><span>PAKDD tutorial on graph learning from the perspective of distances and representations.</span></li>
+    <li><time datetime="2026-05">May 2026</time><span>Received the Editorial Contribution Award from <em>Neural Processing Letters</em>.</span></li>
+    <li><time datetime="2025-11">Nov 2025</time><span>Recognized as a NeurIPS Top 10% Area Chair.</span></li>
+  </ul>
+</section>
+<section>
+  <div class="section-heading"><h2>Selected Publications</h2><a href="{{ '/publications/' | relative_url }}">All publications →</a></div>
+  {% assign featured = site.data.publications | where_exp: "p", "p.feature_order != nil" | sort: "feature_order" %}
+  <div class="featured-list">
+    {% for p in featured %}
+    <article class="featured-paper">
+      <span class="venue">{{ p.short_venue }}</span>
+      <h3><a href="{{ '/publications/#' | append: p.id | relative_url }}">{{ p.title }}</a></h3>
+      <p class="authors">{{ p.authors }}</p>
+      <p>{{ p.summary }}</p>
+      {% if p.pdf and p.pdf != "" %}<a class="paper-link" href="{{ p.pdf }}">Paper ↗</a>{% endif %}
+    </article>
+    {% endfor %}
+  </div>
+</section>
+<section class="about-summary">
+  <div class="section-heading"><h2>Academic Background &amp; Service</h2><a href="{{ '/cv/' | relative_url }}">Full academic profile →</a></div>
+  <p>Before joining CUHK-Shenzhen, I was a Postdoctoral Associate at Cornell University with Prof. Madeleine Udell. I received my Ph.D. in Electronic Engineering from City University of Hong Kong. I am a Senior Member of IEEE, serve as an Associate/Action Editor for <em>Pattern Recognition</em>, <em>Neural Processing Letters</em>, and <em>Transactions on Machine Learning Research</em>, and serve as an Area Chair for ICML, NeurIPS, and ICLR.</p>
+  <details><summary lang="zh-CN">中文简介</summary>
+    <p lang="zh-CN">樊继聪现为香港中文大学（深圳）数据科学学院助理教授、博士生导师、校长青年学者。曾任康奈尔大学博士后，获香港城市大学电子工程博士学位。主要研究人工智能和机器学习，特别是无监督学习、异常检测、图学习和鲁棒矩阵与张量方法。在 NeurIPS、ICML、ICLR、KDD、CVPR、AAAI、IEEE TPAMI、TNNLS 等会议和期刊发表论文，主持国家自然科学基金和广东省自然科学基金项目。2023 年获中国自动化学会自然科学奖一等奖。</p>
+  </details>
+</section>
+<section class="join-band">
+  <div><p class="eyebrow">Join our group</p><h2>Open Positions</h2><p>We welcome motivated PhD students, postdoctoral researchers, and research assistants.</p></div>
+  <a class="button primary" href="{{ '/openings/' | relative_url }}">View openings / 招生招聘 →</a>
+</section>

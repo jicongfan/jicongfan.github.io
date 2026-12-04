@@ -1,0 +1,36 @@
+---
+layout: faculty
+title: Publications
+permalink: /publications/
+---
+<div class="page-heading"><p class="eyebrow">Research output</p><h1>Publications</h1><p>Journal articles, conference papers, and preprints. <span class="muted">* indicates corresponding author.</span></p><a href="{{ site.author.scholar }}">Google Scholar ↗</a></div>
+<div class="pub-toolbar" id="pub-toolbar" hidden>
+  <label for="pub-search">Search publications</label>
+  <input id="pub-search" type="search" placeholder="Title, author, venue, keyword…" autocomplete="off">
+  <label for="pub-year">Year</label>
+  <select id="pub-year"><option value="">All years</option>{% assign groups = site.data.publications | group_by: "year" %}{% for group in groups %}<option value="{{ group.name }}">{{ group.name }}</option>{% endfor %}<option value="preprints">Preprints</option></select>
+  <div id="pub-count" role="status" aria-live="polite"></div>
+</div>
+{% assign groups = site.data.publications | group_by: "year" %}
+<div class="year-nav" aria-label="Jump to year">{% for group in groups %}<a href="#y{{ group.name }}">{{ group.name }}</a>{% endfor %}<a href="#preprints">Preprints</a></div>
+<div id="publications-list">
+{% for group in groups %}
+<section class="pub-group" id="y{{ group.name }}" data-year="{{ group.name }}">
+  <h2 class="year-heading">{{ group.name }} <span>{{ group.items.size }} papers</span></h2>
+  <ol class="publication-list">
+    {% for p in group.items %}
+    <li id="{{ p.id }}" class="publication-item">
+      <div class="pub-title">{{ p.title }}</div><div class="pub-authors">{{ p.authors }}</div><div class="pub-meta"><span>{{ p.venue }}</span>
+      {% if p.pdf and p.pdf != "" %}<a class="paper-link" href="{{ p.pdf }}">Paper ↗</a>{% endif %}
+      {% if p.code and p.code != "" %}<a class="paper-link" href="{{ p.code }}">Code ↗</a>{% endif %}</div>
+    </li>
+    {% endfor %}
+  </ol>
+</section>
+{% endfor %}
+<section class="pub-group" id="preprints" data-year="preprints">
+  <h2 class="year-heading">Preprints</h2>
+  <ol class="publication-list">{% for p in site.data.preprints %}<li class="publication-item"><div class="pub-title">{{ p.title }}</div><div class="pub-authors">{{ p.authors }}</div><div class="pub-meta"><span>{{ p.venue }}</span> {% if p.pdf and p.pdf != "" %}<a class="paper-link" href="{{ p.pdf }}">Paper ↗</a>{% endif %}</div></li>{% endfor %}</ol>
+</section>
+</div>
+<p id="no-results" hidden>No matching publications. Try a different search or year.</p>

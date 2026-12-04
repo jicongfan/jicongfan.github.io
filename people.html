@@ -1,0 +1,26 @@
+---
+layout: faculty
+title: People
+permalink: /people/
+redirect_from:
+  - /students/
+---
+<div class="page-heading"><p class="eyebrow">Research group</p><h1>People</h1><p>Current students, research assistants, visiting students, and alumni.</p></div>
+{% for group in site.data.people %}
+<section class="people-section">
+  <div class="section-heading"><h2>{{ group.title }}</h2></div>
+  <div class="people-grid">
+    {% for person in group.members %}
+    <article class="person">
+      <h3>{{ person.name }}</h3>
+      {% if person.background %}<p>{{ person.background }}</p>{% endif %}
+      {% if person.time %}<p class="muted">{{ person.time }}</p>{% endif %}
+      {% if person.destination %}<p>{{ person.destination }}</p>{% endif %}
+      {% if person.output %}<p class="person-output">{{ person.output }}</p>{% endif %}
+    </article>
+    {% endfor %}
+  </div>
+</section>
+{% endfor %}
+<p class="note">The listed publications include only (co-)first-authored papers during the study or visit at CUHK-Shenzhen.</p>
+<section class="join-band"><div><h2>Join our group</h2><p>We welcome applicants for PhD, postdoctoral, and research assistant positions.</p></div><a class="button primary" href="{{ '/openings/' | relative_url }}">Open positions →</a></section>
