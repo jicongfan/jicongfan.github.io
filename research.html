@@ -3,28 +3,103 @@ layout: faculty
 title: Research
 permalink: /research/
 ---
-<div class="page-heading"><p class="eyebrow">Research agenda</p><h1>Research</h1><p>We develop principled learning methods that discover structure, extract useful representations, and make reliable predictions from complex and imperfect data.</p></div>
-<div class="topic-nav"><a href="#anomaly">01 Anomaly detection</a><a href="#graph">02 Graph learning</a><a href="#representation">03 Unsupervised learning</a><a href="#matrix">04 Matrix &amp; tensor learning</a></div>
+
+<div class="page-heading">
+  <p class="eyebrow">Research agenda</p>
+  <h1>Research</h1>
+  <p>We develop principled and reliable machine learning methods
+    for imperfect data and complex systems, with an emphasis on
+    mathematical foundations, algorithmic innovation, and
+    real-world applications.</p>
+</div>
+
+<!-- Research navigation -->
+<div class="topic-nav">
+  {% for topic in site.data.research %}
+    <a href="#{{ topic.id }}">
+      {{ topic.number }} {{ topic.short_title | default: topic.title }}
+    </a>
+  {% endfor %}
+</div>
+
+<!-- Research topics -->
 {% for topic in site.data.research %}
 <section class="research-topic" id="{{ topic.id }}">
+
   <p class="eyebrow">{{ topic.number }} / Research theme</p>
   <h2>{{ topic.title }}</h2>
-  <div class="topic-layout">
-    <div><p class="question">{{ topic.question }}</p><p>{{ topic.description }}</p>
-    <h3>Representative publications</h3>
-    <ul class="topic-papers">
-    {% for paper in topic.papers %}
-      {% assign p = site.data.publications | where: "id", paper | first %}
-      <li><a href="{{ '/publications/#' | append: p.id | relative_url }}">{{ p.title }}</a></li>
-    {% endfor %}
-    </ul></div>
-    <figure><img src="{{ topic.image | relative_url }}" alt="{{ topic.caption }}" loading="lazy"><figcaption>{{ topic.caption }}</figcaption></figure>
+
+  <div class="topic-layout"
+    {% unless topic.image %}style="grid-template-columns: 1fr;"{% endunless %}>
+
+    <div>
+      {% if topic.question %}
+        <p class="question">{{ topic.question }}</p>
+      {% endif %}
+
+      <p>{{ topic.description }}</p>
+
+      {% if topic.papers and topic.papers.size > 0 %}
+        <h3>Representative publications</h3>
+
+        <ul class="topic-papers">
+          {% for paper in topic.papers %}
+            {% assign p = site.data.publications | where: "id", paper | first %}
+            {% if p %}
+              <li>
+                <a href="{{ '/publications/#' | append: p.id | relative_url }}">
+                  {{ p.title }}
+                </a>
+              </li>
+            {% endif %}
+          {% endfor %}
+        </ul>
+      {% endif %}
+    </div>
+
+    {% if topic.image %}
+      <figure>
+        <img src="{{ topic.image | relative_url }}"
+             alt="{{ topic.caption | escape }}"
+             loading="lazy">
+        {% if topic.caption %}
+          <figcaption>{{ topic.caption }}</figcaption>
+        {% endif %}
+      </figure>
+    {% endif %}
+
   </div>
-  <details class="figure-details"><summary>Additional research figures</summary><div class="figure-grid">
-  {% for fig in topic.figures %}
-    <figure><img src="{{ fig.image | relative_url }}" alt="{{ fig.caption }}" loading="lazy"><figcaption>{{ fig.caption }}</figcaption></figure>
-  {% endfor %}
-  </div></details>
+
+  {% if topic.figures and topic.figures.size > 0 %}
+    <details class="figure-details">
+      <summary>Additional research figures</summary>
+
+      <div class="figure-grid">
+        {% for fig in topic.figures %}
+          <figure>
+            <img src="{{ fig.image | relative_url }}"
+                 alt="{{ fig.caption | escape }}"
+                 loading="lazy">
+            {% if fig.caption %}
+              <figcaption>{{ fig.caption }}</figcaption>
+            {% endif %}
+          </figure>
+        {% endfor %}
+      </div>
+
+    </details>
+  {% endif %}
+
 </section>
 {% endfor %}
-<section class="join-band"><div><h2>Interested in collaboration?</h2><p>Explore the full publication list or get in touch to discuss research directions.</p></div><a class="button primary" href="{{ '/contact/' | relative_url }}">Contact →</a></section>
+
+<!-- Collaboration -->
+<section class="join-band">
+  <div>
+    <h2>Interested in collaboration?</h2>
+    <p>We welcome collaborations on fundamental machine learning
+      research and interdisciplinary applications.</p>
+  </div>
+  <a class="button primary"
+     href="{{ '/contact/' | relative_url }}">Contact →</a>
+</section>
