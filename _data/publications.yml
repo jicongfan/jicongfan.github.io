@@ -1,21 +1,3 @@
-- id: paper-95
-  year: 2026
-  title: "Mapping and Measuring the Behavioral Evolution of Large Language Models"
-  authors: "Dong Qiao, Chris Ding, <strong>Jicong Fan</strong>*"
-  venue: "arXiv preprint arXiv:2608.11027"
-  short_venue: "arXiv 2026"
-  pdf: "https://arxiv.org/pdf/2608.11027.pdf"
-  project: "https://arxiv.org/abs/2608.11027"
-  summary: "A label-free framework for mapping and quantifying the behavioral evolution of large language models."
-- id: paper-96
-  year: 2026
-  title: "The Retriever Should Remember: Experience-Amortized Reranking for Long-Term Agent Memory"
-  authors: "Qi Feng, Chris Ding, <strong>Jicong Fan</strong>"
-  venue: "arXiv preprint arXiv:2608.22767"
-  short_venue: "arXiv 2026"
-  pdf: "https://arxiv.org/pdf/2608.22767.pdf"
-  project: "https://arxiv.org/abs/2608.22767"
-  summary: "An experience-amortized reranking framework that enables long-term agents to reuse retrieval experience."
 - id: paper-87
   year: 2026
   title: Clustering Graphs Using Minimum Factorization Distance
