@@ -39,22 +39,36 @@ permalink: /research/
 
       <p>{{ topic.description }}</p>
 
-      {% if topic.papers and topic.papers.size > 0 %}
-        <h3>Representative publications</h3>
+{% if topic.papers or topic.preprints %}
+  <h3>Representative Publications</h3>
 
-        <ul class="topic-papers">
-          {% for paper in topic.papers %}
-            {% assign p = site.data.publications | where: "id", paper | first %}
-            {% if p %}
-              <li>
-                <a href="{{ '/publications/#' | append: p.id | relative_url }}">
-                  {{ p.title }}
-                </a>
-              </li>
-            {% endif %}
-          {% endfor %}
-        </ul>
+  <ul class="topic-papers">
+
+    {% for paper in topic.papers %}
+      {% assign p = site.data.publications | where: "id", paper | first %}
+      {% if p %}
+        <li>
+          <a href="{{ '/publications/' | relative_url }}#{{ p.id }}">
+            {{ p.title }}
+          </a>
+        </li>
       {% endif %}
+    {% endfor %}
+
+    {% for paper in topic.preprints %}
+      {% assign p = site.data.preprints | where: "id", paper | first %}
+      {% if p %}
+        <li>
+          <a href="{{ p.pdf }}" target="_blank" rel="noopener noreferrer">
+            {{ p.title }}
+          </a>
+          <span class="preprint-label">[Preprint]</span>
+        </li>
+      {% endif %}
+    {% endfor %}
+
+  </ul>
+{% endif %}
     </div>
 
     {% if topic.image %}
