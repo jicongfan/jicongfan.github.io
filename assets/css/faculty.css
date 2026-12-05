@@ -5,3 +5,9 @@
 @media(max-width:430px){.hero{display:block}.portrait-wrap{width:122px;margin-bottom:15px}.portrait-caption{display:none}.hero .chinese-name{display:inline}.research-grid,.people-grid,.figure-grid{grid-template-columns:1fr}.news-list li{grid-template-columns:74px 1fr;gap:9px}.pub-toolbar{grid-template-columns:minmax(0,1fr) 92px;padding:10px;gap:6px 8px}.contact-card{grid-template-columns:1fr}.contact-portrait{width:120px}.main-content{padding-left:16px;padding-right:16px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 .pub-title{font-size:.98rem;font-weight:650;color:var(--navy);line-height:1.4;margin-bottom:4px}.pub-authors{color:var(--muted);font-size:.84rem;line-height:1.5}.pub-meta{font-size:.82rem;color:var(--muted);margin-top:3px}.publication-item{padding-top:11px;padding-bottom:13px}
+.preprint-label {
+  font-size: 0.85em;
+  color: #888;
+  margin-left: 4px;
+  font-weight: normal;
+}
