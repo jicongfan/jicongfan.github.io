@@ -111,22 +111,38 @@
   short_title: LLMs & AI Agents
   title: Reliable LLMs & AI Agents
   summary: >-
-    Hallucination detection, uncertainty estimation, trustworthy reasoning,
-    agent memory, and reliable decision-making.
+    Hallucination detection, trustworthy evaluation, agent memory,
+    and reliable decision-making.
   question: >-
-    How can large language models and AI agents reason and act reliably
-    in complex and uncertain environments?
+    How can large language models and AI agents reason and act
+    reliably in complex and uncertain environments?
   description: >-
-    We investigate principled and efficient methods for improving the
-    reliability of large language models and AI agents. Our current work
-    focuses on unsupervised hallucination detection, training-free evaluation,
-    and reliability assessment. We are also interested in uncertainty
-    estimation, trustworthy reasoning, agent memory, and reliable
+    We investigate principled and efficient methods for improving
+    the reliability of large language models and AI agents. Our work
+    includes unsupervised hallucination detection, training-free
+    evaluation, behavioral analysis of LLMs, and memory-augmented
+    retrieval for long-term agents. We are also interested in
+    uncertainty estimation, trustworthy reasoning, and reliable
     decision-making.
+
+  image: /images/llm_behavior_map.png
+  caption: >-
+    Behavioral map of large language models, illustrating family
+    structure, outliers, and cross-family relationships.
+
   papers:
     - paper-90
     - paper-91
     - paper-93
+    - paper-95
+    - paper-96
+
+  figures:
+    - image: /images/earm_overview.png
+      caption: >-
+        Overview of EARM (Experience-Amortized Reranking for Memory),
+        showing semantic retrieval, retrieval-experience accumulation,
+        online completion, and mixed reranking.
 
 - id: valuation
   number: "05"
