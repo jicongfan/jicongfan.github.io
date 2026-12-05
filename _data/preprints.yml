@@ -6,7 +6,18 @@
   authors: Dong Qiao, <strong>Jicong Fan</strong>*
   title: Mutual Regression Distance
   venue: arXiv 2025
-- pdf: https://arxiv.org/pdf/2401.13913
-  authors: Zixiao Wang, Dong Qiao, <strong>Jicong Fan</strong>*
-  title: Spectral Clustering for Discrete Distributions
-  venue: arXiv 2024
+- id: llm-behavior-2026
+  year: 2026
+  title: "Mapping and Measuring the Behavioral Evolution of Large Language Models"
+  authors: "Dong Qiao, Chris Ding, <strong>Jicong Fan</strong>*"
+  venue: "arXiv preprint arXiv:2608.11027"
+  pdf: "https://arxiv.org/pdf/2608.11027"
+  summary: "Mapping and quantifying the behavioral evolution of large language models through their response geometry."
+- id: earm-2026
+  year: 2026
+  title: "The Retriever Should Remember: Experience-Amortized Reranking for Long-Term Agent Memory"
+  authors: "Qi Feng, Chris Ding, <strong>Jicong Fan</strong>"
+  venue: "arXiv preprint arXiv:2608.22767"
+  pdf: "https://arxiv.org/pdf/2608.22767"
+  code: "https://github.com/FengQi-HITSZ/earm"
+  summary: "Experience-amortized reranking through causal matrix completion for long-term agent memory."
