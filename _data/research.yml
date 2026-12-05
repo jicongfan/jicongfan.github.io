@@ -1,89 +1,94 @@
 - id: anomaly
-  number: '01'
+  number: "01"
+  short_title: Anomaly Detection
   title: Generalizable Anomaly Detection
-  question: How can we recognize anomalies without labels, under domain shifts, and
-    in the presence of missing or noisy data?
-  description: Our work studies universal and automated anomaly detection, robust
-    density estimation, incomplete-data detection, fairness, and training-free detection
-    of LLM hallucinations.
-  image: /images/plad.png
-  caption: Perturbation learning for anomaly detection.
-  papers:
-  - paper-7
-  - paper-16
-  - paper-24
-  - paper-2
-  - paper-90
-  figures:
-  - image: /images/do2hsc.png
-    caption: Deep orthogonal hypersphere compression.
-  - image: /images/rgp.png
-    caption: Projection-based anomaly detection.
+  question: >
+    How can machines reliably detect anomalies in unseen
+    environments without extensive labeling or retraining?
+  description: >
+    We develop generalizable, automated, and robust anomaly
+    detection methods for complex and heterogeneous data.
+    Our research focuses on unsupervised anomaly detection,
+    cross-domain generalization, universal anomaly detection
+    models, automated model selection, and anomaly detection
+    with incomplete or noisy data.
+
 - id: graph
-  number: '02'
-  title: Graph Learning and Structural Representation
-  question: How can we learn comparable and informative representations of graphs
-    with diverse sizes and structures?
-  description: We investigate graph distances and kernels, graph-level representations,
-    graph clustering, and transferable structural learning, combining optimization
-    and statistical principles with scalable learning methods.
-  image: /images/lovasz.png
-  caption: Lovász principle for unsupervised graph representation learning.
-  papers:
-  - paper-14
-  - paper-87
-  - paper-32
-  - paper-23
-  - paper-89
-  figures:
-  - image: /images/gckm.png
-    caption: Graph convolutional kernel machines.
+  number: "02"
+  short_title: Graph Learning
+  title: Graph Learning & Structural Representation
+  question: >
+    How can machines effectively represent, compare, and
+    learn from complex relational structures?
+  description: >
+    We investigate principled methods for graph representation
+    learning, graph distances and kernels, graph clustering,
+    and cross-domain graph learning. Our goal is to develop
+    efficient and generalizable algorithms that capture
+    structural and distributional information across diverse
+    graphs and relational data.
+
 - id: representation
-  number: '03'
-  title: Unsupervised Learning and Data Representation
-  question: How can useful low-dimensional structure be discovered without labels?
-  description: Our work develops clustering, manifold learning, data visualization,
-    and automated machine learning algorithms, including scalable subspace clustering
-    and automated spectral clustering.
-  image: /images/autosc.png
-  caption: Automated spectral clustering.
-  papers:
-  - paper-54
-  - paper-60
-  - paper-8
-  - paper-94
-  - paper-88
-  figures:
-  - image: /images/edesc.png
-    caption: Efficient deep embedded subspace clustering.
-  - image: /images/kfsc.png
-    caption: Large-scale subspace clustering via k-factorization.
-  - image: /images/automl.png
-    caption: Automated machine learning.
-- id: matrix
-  number: '04'
-  title: Robust Matrix and Tensor Learning
-  question: How can we recover meaningful structure from incomplete, corrupted, or
-    high-dimensional measurements?
-  description: We study matrix completion, tensor decomposition, robust principal
-    component analysis, and low-rank regularization, with applications to data imputation,
-    signal processing and scientific data analysis.
-  image: /images/fgsr.png
-  caption: Factor group sparse regularization for low-rank matrix recovery.
-  papers:
-  - paper-69
-  - paper-52
-  - paper-34
-  - paper-43
-  - paper-1
-  figures:
-  - image: /images/kfmc.png
-    caption: Matrix completion.
-  - image: /images/dnlmc.png
-    caption: Dynamic nonlinear matrix completion.
-  - image: /images/fig_cp.png
-    caption: Tensor decomposition.
-  - image: /images/lrtc.png
-    caption: Low-rank tensor completion.
-  - image: /images/trpca.png
-    caption: Tensor robust PCA.
+  number: "03"
+  short_title: Unsupervised Learning
+  title: Unsupervised Learning & Data Modeling
+  question: >
+    How can machines discover meaningful structures and
+    representations from complex and imperfect data without
+    supervision?
+  description: >
+    We study fundamental methods for unsupervised learning
+    and structured data modeling, including clustering,
+    manifold learning, dimensionality reduction, data
+    visualization, low-rank matrix and tensor modeling,
+    missing data imputation, and robust data recovery.
+    Our research emphasizes mathematical foundations,
+    computational efficiency, and robustness.
+
+- id: llm
+  number: "04"
+  short_title: LLMs & AI Agents
+  title: Reliable LLMs & AI Agents
+  question: >
+    How can large language models and AI agents become
+    more reliable, efficient, and trustworthy?
+  description: >
+    We investigate principled methods for improving the
+    reliability and efficiency of large language models
+    and AI agents. Our research interests include hallucination
+    detection, uncertainty estimation, training-free evaluation,
+    reliable reasoning, agent memory, and trustworthy
+    decision-making.
+
+- id: valuation
+  number: "05"
+  short_title: Data-Centric AI
+  title: Data-Centric AI & Data Valuation
+  question: >
+    How can we quantify the value of data and identify
+    informative samples to improve machine learning?
+  description: >
+    We develop principled, efficient, and generalizable
+    methods for data valuation, data selection, data attribution,
+    influence estimation, and data quality assessment.
+    We are particularly interested in training-free approaches
+    that reduce computational costs and improve the efficiency
+    and reliability of machine learning models.
+
+- id: applications
+  number: "06"
+  short_title: Industry & Healthcare
+  title: AI for Industry & Healthcare
+  question: >
+    How can advances in machine learning address critical
+    challenges in industrial and healthcare systems?
+  description: >
+    We develop and apply advanced machine learning methods
+    to real-world problems in intelligent manufacturing
+    and healthcare. Our research includes semiconductor
+    manufacturing, industrial process monitoring, fault
+    detection and diagnosis, biomedical data analysis,
+    EEG-based brain disorder detection, and intelligent
+    healthcare systems. We aim to bridge fundamental
+    machine learning research and practical challenges
+    in complex real-world systems.
