@@ -2,93 +2,176 @@
   number: "01"
   short_title: Anomaly Detection
   title: Generalizable Anomaly Detection
-  question: >
-    How can machines reliably detect anomalies in unseen
-    environments without extensive labeling or retraining?
-  description: >
-    We develop generalizable, automated, and robust anomaly
-    detection methods for complex and heterogeneous data.
-    Our research focuses on unsupervised anomaly detection,
-    cross-domain generalization, universal anomaly detection
-    models, automated model selection, and anomaly detection
-    with incomplete or noisy data.
+  summary: >-
+    Unsupervised detection, cross-domain generalization, automated model
+    selection, and learning with incomplete data.
+  question: >-
+    How can we reliably detect anomalies in unseen environments without
+    extensive labeling or retraining?
+  description: >-
+    We develop principled, generalizable, and automated anomaly detection
+    methods for complex and heterogeneous data. Our research focuses on
+    universal anomaly detection models, cross-domain generalization, automated
+    model selection, robust density estimation, fairness, and anomaly detection
+    in the presence of missing or noisy data.
+  image: /images/plad.png
+  caption: Perturbation learning for anomaly detection.
+  papers:
+    - paper-7
+    - paper-16
+    - paper-24
+    - paper-2
+    - paper-92
+    - paper-55
+  figures:
+    - image: /images/do2hsc.png
+      caption: Deep orthogonal hypersphere compression.
+    - image: /images/rgp.png
+      caption: Projection-based anomaly detection.
 
 - id: graph
   number: "02"
   short_title: Graph Learning
   title: Graph Learning & Structural Representation
-  question: >
-    How can machines effectively represent, compare, and
-    learn from complex relational structures?
-  description: >
-    We investigate principled methods for graph representation
-    learning, graph distances and kernels, graph clustering,
-    and cross-domain graph learning. Our goal is to develop
-    efficient and generalizable algorithms that capture
-    structural and distributional information across diverse
-    graphs and relational data.
+  summary: >-
+    Graph distances, graph kernels, representation learning, and cross-domain
+    graph learning.
+  question: >-
+    How can we learn informative and transferable representations of graphs
+    with diverse sizes and structures?
+  description: >-
+    We investigate principled methods for graph distances and kernels,
+    graph representation learning, graph clustering, and cross-domain graph
+    learning. Our goal is to capture structural and distributional information
+    across diverse relational data by combining mathematical foundations,
+    statistical learning, and scalable computational methods.
+  image: /images/lovasz.png
+  caption: Lovász principle for unsupervised graph representation learning.
+  papers:
+    - paper-14
+    - paper-87
+    - paper-32
+    - paper-23
+    - paper-89
+  figures:
+    - image: /images/gckm.png
+      caption: Graph convolutional kernel machines.
 
 - id: representation
   number: "03"
   short_title: Unsupervised Learning
   title: Unsupervised Learning & Data Modeling
-  question: >
-    How can machines discover meaningful structures and
-    representations from complex and imperfect data without
-    supervision?
-  description: >
-    We study fundamental methods for unsupervised learning
-    and structured data modeling, including clustering,
-    manifold learning, dimensionality reduction, data
-    visualization, low-rank matrix and tensor modeling,
-    missing data imputation, and robust data recovery.
-    Our research emphasizes mathematical foundations,
-    computational efficiency, and robustness.
+  summary: >-
+    Clustering, manifold learning, data visualization, matrix and tensor
+    methods, and robust data recovery.
+  question: >-
+    How can we discover meaningful structures and representations from
+    complex and imperfect data without supervision?
+  description: >-
+    We develop fundamental methods for unsupervised learning and structured
+    data modeling, including clustering, manifold learning, dimensionality
+    reduction, data visualization, and automated machine learning. We also
+    investigate low-rank matrix and tensor modeling, missing data imputation,
+    and robust data recovery. Our research emphasizes mathematical foundations,
+    computational efficiency, and robustness to imperfect observations.
+  image: /images/autosc.png
+  caption: Automated spectral clustering.
+  papers:
+    - paper-54
+    - paper-60
+    - paper-8
+    - paper-94
+    - paper-69
+    - paper-52
+    - paper-34
+    - paper-43
+    - paper-1
+  figures:
+    - image: /images/edesc.png
+      caption: Efficient deep embedded subspace clustering.
+    - image: /images/kfsc.png
+      caption: Large-scale subspace clustering via k-factorization.
+    - image: /images/automl.png
+      caption: Automated machine learning.
+    - image: /images/fgsr.png
+      caption: Factor group sparse regularization for low-rank matrix recovery.
+    - image: /images/kfmc.png
+      caption: Matrix completion.
+    - image: /images/dnlmc.png
+      caption: Dynamic nonlinear matrix completion.
+    - image: /images/fig_cp.png
+      caption: Tensor decomposition.
+    - image: /images/lrtc.png
+      caption: Low-rank tensor completion.
+    - image: /images/trpca.png
+      caption: Tensor robust PCA.
 
 - id: llm
   number: "04"
   short_title: LLMs & AI Agents
   title: Reliable LLMs & AI Agents
-  question: >
-    How can large language models and AI agents become
-    more reliable, efficient, and trustworthy?
-  description: >
-    We investigate principled methods for improving the
-    reliability and efficiency of large language models
-    and AI agents. Our research interests include hallucination
-    detection, uncertainty estimation, training-free evaluation,
-    reliable reasoning, agent memory, and trustworthy
+  summary: >-
+    Hallucination detection, uncertainty estimation, trustworthy reasoning,
+    agent memory, and reliable decision-making.
+  question: >-
+    How can large language models and AI agents reason and act reliably
+    in complex and uncertain environments?
+  description: >-
+    We investigate principled and efficient methods for improving the
+    reliability of large language models and AI agents. Our current work
+    focuses on unsupervised hallucination detection, training-free evaluation,
+    and reliability assessment. We are also interested in uncertainty
+    estimation, trustworthy reasoning, agent memory, and reliable
     decision-making.
+  papers:
+    - paper-90
+    - paper-91
+    - paper-93
 
 - id: valuation
   number: "05"
   short_title: Data-Centric AI
   title: Data-Centric AI & Data Valuation
-  question: >
-    How can we quantify the value of data and identify
-    informative samples to improve machine learning?
-  description: >
-    We develop principled, efficient, and generalizable
-    methods for data valuation, data selection, data attribution,
-    influence estimation, and data quality assessment.
-    We are particularly interested in training-free approaches
-    that reduce computational costs and improve the efficiency
-    and reliability of machine learning models.
+  summary: >-
+    Data valuation, data selection, influence estimation, and data quality
+    assessment.
+  question: >-
+    How can we quantify the utility of data and identify informative samples
+    without prohibitive computational costs?
+  description: >-
+    We develop principled, scalable, and generalizable methods for data
+    valuation and data quality assessment. Our research interests include
+    Shapley value estimation, training-free data valuation, data attribution,
+    influence estimation, and data selection. We aim to improve the efficiency
+    and reliability of machine learning by understanding how individual data
+    samples contribute to model performance.
+  papers:
+    - paper-88
+    - paper-6
 
 - id: applications
   number: "06"
   short_title: Industry & Healthcare
   title: AI for Industry & Healthcare
-  question: >
-    How can advances in machine learning address critical
-    challenges in industrial and healthcare systems?
-  description: >
-    We develop and apply advanced machine learning methods
-    to real-world problems in intelligent manufacturing
-    and healthcare. Our research includes semiconductor
-    manufacturing, industrial process monitoring, fault
-    detection and diagnosis, biomedical data analysis,
-    EEG-based brain disorder detection, and intelligent
-    healthcare systems. We aim to bridge fundamental
-    machine learning research and practical challenges
-    in complex real-world systems.
+  summary: >-
+    Intelligent manufacturing, industrial process monitoring, biomedical
+    data analysis, and disease diagnosis.
+  question: >-
+    How can advances in machine learning address critical challenges in
+    industrial and healthcare systems?
+  description: >-
+    We develop and apply machine learning methods to real-world problems
+    in advanced manufacturing and healthcare. Our research interests include
+    semiconductor manufacturing, industrial process monitoring, fault detection
+    and diagnosis, biomedical data analysis, EEG analysis, brain disorder
+    detection, and single-cell data analysis. We aim to bridge fundamental
+    machine learning research and practical challenges in complex real-world
+    systems.
+  papers:
+    - paper-35
+    - paper-36
+    - paper-56
+    - paper-57
+    - paper-71
+    - paper-83
+    - paper-82
