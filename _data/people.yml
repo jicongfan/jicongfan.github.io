@@ -19,18 +19,19 @@
     - name: Qi Feng
       background: BSc, HIT-Shenzhen
       time: Joined Fall 2025
+    - name: Zeyang Ding
+      background: BSc/MSc, Southern University of Science and Technology
+      time: Joined Spring 2027
+      output: 2 NeurIPS
 - title: MPhil Students
   members:
     - name: Yani Luo
     - name: Tianyang Gong
     - name: Xuyan Liu
+    - name: Zixian Tang
 - title: Research Assistants & Visiting Students
   members:
-    - name: Zeyang Ding
-      background: BSc/MSc, Southern University of Science and Technology
-      output: 2 NeurIPS
-    - name: Zixian Tang
-      background: BSc, Chongqing University
+    - name: 
 - title: Graduated Students
   members:
     - name: Yan Sun
