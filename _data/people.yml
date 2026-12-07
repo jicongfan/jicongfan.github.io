@@ -34,24 +34,27 @@
     - name: 
 - title: Graduated Students
   members:
-    - name: Yan Sun
+    - name: Yan Sun (UG)
       time: '2023'
       destination: NUS
       output: 1 TKDD · 1 ICLR Spotlight
-    - name: Yi Han
+    - name: Yi Han ((UG)
       time: '2023'
       destination: CMU
-    - name: Haokun Zhao
+    - name: Haokun Zhao (UG)
       time: '2024'
       destination: UCSD
-    - name: Zixiao Wang
+    - name: Zixiao Wang (UG)
       time: '2024'
       destination: UCLA
       output: 1 NeurIPS
-    - name: Xinxian Ma
+    - name: Xinxian Ma (UG)
       time: '2025'
       output: 1 AAAI
-    - name: Ziheng Sun
+    - name: Zhenhao Jiang (MSc)
+      time: '2023'
+      output: 1 ICDM
+    - name: Ziheng Sun (PhD)
       time: '2025'
       destination: Shenzhen Bay Laboratory
       output: 1 NeurIPS · 1 ICML · 1 IJCAI
@@ -66,9 +69,6 @@
     - name: Zhihao Wu
       time: '2023'
       output: 1 NeurIPS · 1 IJCAI
-    - name: Zhenhao Jiang
-      time: '2023'
-      output: 1 ICDM
     - name: Yunhe Zhang
       time: 2022–2024
       output: 1 IJCAI · 1 ICLR Spotlight
@@ -79,3 +79,6 @@
     - name: Wei Dai
       time: 2022–2024
       output: 1 TNNLS · 1 AAAI · 1 ICLR
+    - name: Jirui Dai
+      time: 2024–2026
+      output: 1 IEEE TII
