@@ -11,3 +11,19 @@
   margin-left: 4px;
   font-weight: normal;
 }
+/* Academic highlights */
+
+.highlight-blue {
+  color: #174A7E;
+  font-weight: 600;
+}
+
+.highlight-red {
+  color: #A62935;
+  font-weight: 600;
+}
+
+.highlight-green {
+  color: #28734F;
+  font-weight: 600;
+}
