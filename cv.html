@@ -1,35 +1,320 @@
+
 ---
 layout: faculty
 title: Academic Profile
 permalink: /cv/
 ---
-<div class="page-heading"><p class="eyebrow">About</p><h1>Academic Profile</h1><p>Jicong Fan · Assistant Professor, School of Data Science, CUHK-Shenzhen</p><a href="{{ site.author.university }}">University profile ↗</a></div>
+
+<div class="page-heading">
+  <p class="eyebrow">About</p>
+  <h1>Academic Profile</h1>
+  <p>Jicong Fan · Assistant Professor, School of Data Science, CUHK-Shenzhen</p>
+  <a href="{{ site.author.university }}">University profile ↗</a>
+</div>
+
+<!-- Biography -->
 <section>
-<h2>Biography</h2>
-<p>I am an Assistant Professor at the School of Data Science, The Chinese University of Hong Kong, Shenzhen. Before joining CUHK-Shenzhen, I was a Postdoctoral Associate (advisor: Madeleine Udell) at the School of Operations Research and Information Engineering, Cornell University, Ithaca, USA. I completed my PhD at City University of Hong Kong in Electronic Engineering under the supervision of Prof. Tommy W.S. Chow. During my PhD, I was a visiting scholar at the Department of Electrical and Computer Engineering, University of Wisconsin-Madison, USA. I obtained my Bachelor's (Automation) and Master's (Control Science and Engineering, supervisor: Youqing Wang) degrees from Beijing University of Chemical Technology. After that, I was a Research Assistant at The University of Hong Kong.</p>
-<p>My research focuses on artificial intelligence and machine learning, with extensive work in matrix/tensor methods, clustering algorithms, graph learning, anomaly detection, and recommender systems. I have led research projects funded by the National Natural Science Foundation of China (Young Scientists Fund and General Program) and the Guangdong Provincial Natural Science Foundation (General Program).</p>
+  <h2>Biography</h2>
+
+  <p>
+    I am an Assistant Professor at the School of Data Science,
+    The Chinese University of Hong Kong, Shenzhen (CUHK-Shenzhen).
+    Before joining CUHK-Shenzhen, I was a Postdoctoral Associate
+    at Cornell University, working with Prof. Madeleine Udell
+    in the School of Operations Research and Information Engineering.
+    I received my Ph.D. in Electronic Engineering from City University
+    of Hong Kong, under the supervision of Prof. Tommy W. S. Chow.
+    During my doctoral studies, I was a visiting scholar at the
+    University of Wisconsin-Madison. I received my Bachelor's
+    and Master's degrees from Beijing University of Chemical Technology
+    and subsequently worked as a Research Assistant at The University
+    of Hong Kong.
+  </p>
+
+  <p>
+    My research focuses on
+    <strong class="highlight-blue">principled and reliable machine
+    learning for imperfect data and complex systems</strong>.
+    I develop theoretically grounded and computationally efficient
+    algorithms across six interconnected areas:
+    generalizable anomaly detection, graph learning and structural
+    representation, unsupervised learning and data modeling,
+    reliable large language models and AI agents, data-centric AI
+    and data valuation, and AI for industry and healthcare.
+    My research addresses fundamental challenges in learning from
+    heterogeneous, noisy, incomplete, and complex data, with an
+    emphasis on generalization, robustness, and reliability.
+    <a href="{{ '/research/' | relative_url }}">Research overview →</a>
+  </p>
+
+  <p>
+    My research has resulted in publications in leading international
+    conferences and journals, including
+    <strong class="highlight-blue">NeurIPS, ICML, ICLR, KDD, CVPR, AAAI,
+    IEEE TPAMI, TNNLS, TSP, and TII</strong>.
+    My contributions span mathematical foundations, algorithmic
+    innovation, and practical machine learning, particularly in
+    universal anomaly detection, graph representation learning,
+    unsupervised learning, robust matrix and tensor modeling,
+    data valuation, and trustworthy AI.
+    <a href="{{ '/publications/' | relative_url }}">Publications →</a>
+  </p>
+
+  <p>
+    I have been recognized among the
+    <strong class="highlight-red">Stanford/Elsevier World's Top 2%
+    Scientists</strong> for both single-year and career-long impact,
+    and received the
+    <strong class="highlight-red">First Prize of the Natural Science
+    Award of the Chinese Association of Automation</strong>.
+    I serve as an Associate Editor of
+    <strong class="highlight-blue"><em>Pattern Recognition</em></strong>
+    and <em>Neural Processing Letters</em>, an Action Editor of
+    <em>Transactions on Machine Learning Research</em>, and have
+    served as an Area Chair for ICML, NeurIPS, and ICLR.
+    I am also a Senior Area Chair for ICML 2027.
+  </p>
+
+  <p>
+    Beyond fundamental research, I actively pursue interdisciplinary
+    applications of AI in advanced manufacturing and healthcare,
+    particularly semiconductor manufacturing, industrial process
+    monitoring, biomedical data analysis, and EEG-based brain
+    disorder detection. I have led research projects funded by the
+    <strong class="highlight-green">National Natural Science Foundation
+    of China (Young Scientists Fund and General Program)</strong>
+    and the Guangdong Provincial Natural Science Foundation
+    (General Program).
+  </p>
 </section>
-<section><h2>Academic Service</h2>
-<ul class="clean-list">
-<li>Associate Editor, <em>Pattern Recognition</em></li>
-<li>Associate Editor, <em>Neural Processing Letters</em></li>
-<li>Action Editor, <em>Transactions on Machine Learning Research</em></li>
-<li>Senior Area Chair, ICML 2027</li>
-<li>Area Chair, ICML, NeurIPS, and ICLR</li>
-<li>Senior Program Committee Member, AAAI, IJCAI, WSDM, and PAKDD</li>
-<li>Senior Member, IEEE</li>
-<li>Conference PC Member: COLT, AISTATS, NeurIPS, ICLR, ICML, CVPR, AAAI, KDD, IJCAI</li>
-<li>Journal Reviewer: IEEE TNNLS/TII/TSP/TIP/TPAMI/TKDE, Pattern Recognition, SIAM Journal on Mathematics of Data Science, Mathematical Programming, Journal of Scientific Computing, etc.</li>
-</ul></section>
-<section><h2>Honors and Awards</h2>
-<ul class="clean-list">
-<li>Editorial Contribution Award of <em>Neural Processing Letters</em>, May 2026</li>
-<li>NeurIPS Top 10% Area Chair, Nov 2025</li>
-<li>Stanford/Elsevier Top 2% Scientists — single-year impact (2023–2026), career-long impact (2025–2026)</li>
-<li>First Prize of the Natural Science Award of the Chinese Association of Automation, Oct 2023</li>
-<li>CityU Outstanding Academic Performance Award / Research Tuition Scholarship, Aug 2017</li>
-<li>Outstanding Graduates of Beijing University of Chemical Technology (5%), Jun 2013</li>
-<li>Excellent Master's Thesis Award of Beijing University of Chemical Technology (5%), Jun 2013</li>
-<li>Zhang Zhong-Jun Academician Outstanding Paper Award (1%), Aug 2012</li>
-</ul></section>
-<section><h2>Tutorials, Workshops and Invited Activities</h2><ul class="clean-list">{% for a in site.data.activities %}<li>{{ a.citation }} {% if a.url and a.url != "" %}<a href="{{ a.url }}">Website ↗</a>{% endif %}</li>{% endfor %}</ul></section>
+
+<!-- Honors and Awards -->
+<section>
+  <h2>Honors and Awards</h2>
+
+  <ul class="clean-list">
+    <li>
+      <strong class="highlight-red">
+        Stanford/Elsevier World's Top 2% Scientists
+      </strong>
+      — Single-Year Impact (2023–2026) and
+      Career-Long Impact (2025–2026)
+    </li>
+
+    <li>
+      <strong class="highlight-red">
+        First Prize of the Natural Science Award of the Chinese
+        Association of Automation
+      </strong>, October 2023
+    </li>
+
+    <li>
+      <strong class="highlight-blue">
+        NeurIPS Top 10% Area Chair
+      </strong>, November 2025
+    </li>
+
+    <li>
+      Editorial Contribution Award of
+      <em>Neural Processing Letters</em>, May 2026
+    </li>
+
+    <li>
+      Zhang Zhong-Jun Academician Outstanding Paper Award
+      (Top 1%), August 2012
+    </li>
+
+    <li>
+      CityU Outstanding Academic Performance Award /
+      Research Tuition Scholarship, August 2017
+    </li>
+
+    <li>
+      Outstanding Graduates of Beijing University of
+      Chemical Technology (Top 5%), June 2013
+    </li>
+
+    <li>
+      Excellent Master's Thesis Award of Beijing University
+      of Chemical Technology (Top 5%), June 2013
+    </li>
+  </ul>
+</section>
+
+<!-- Academic Service -->
+<section>
+  <h2>Academic Service and Leadership</h2>
+
+  <h3>Journal Editorial Roles</h3>
+  <ul class="clean-list">
+    <li>
+      <strong class="highlight-blue">Associate Editor</strong>,
+      <em>Pattern Recognition</em>
+    </li>
+    <li>
+      <strong class="highlight-blue">Associate Editor</strong>,
+      <em>Neural Processing Letters</em>
+    </li>
+    <li>
+      <strong class="highlight-blue">Action Editor</strong>,
+      <em>Transactions on Machine Learning Research (TMLR)</em>
+    </li>
+  </ul>
+
+  <h3>Conference Leadership</h3>
+  <ul class="clean-list">
+    <li>
+      <strong class="highlight-red">Senior Area Chair, ICML 2027</strong>
+    </li>
+    <li>
+      <strong class="highlight-blue">
+        Area Chair, ICML, NeurIPS, and ICLR
+      </strong>
+    </li>
+    <li>
+      Senior Program Committee Member, AAAI, IJCAI, WSDM, and PAKDD
+    </li>
+  </ul>
+
+  <h3>Professional Service</h3>
+  <ul class="clean-list">
+    <li>
+      <strong class="highlight-blue">Senior Member, IEEE</strong>
+    </li>
+    <li>
+      Conference Program Committee Member: COLT, AISTATS,
+      NeurIPS, ICLR, ICML, CVPR, AAAI, KDD, and IJCAI
+    </li>
+    <li>
+      Journal Reviewer: IEEE TPAMI, TNNLS, TII, TSP, TIP, TKDE,
+      <em>Pattern Recognition</em>,
+      <em>SIAM Journal on Mathematics of Data Science</em>,
+      <em>Mathematical Programming</em>,
+      <em>Journal of Scientific Computing</em>, etc.
+    </li>
+  </ul>
+</section>
+
+<!-- Research Impact -->
+<section>
+  <h2>Research Contributions and Impact</h2>
+
+  <p>
+    My research bridges fundamental machine learning methodology
+    and real-world applications, with the overarching goal of
+    developing generalizable, efficient, and reliable learning
+    algorithms and intelligent systems.
+  </p>
+
+  <ul class="clean-list">
+    <li>
+      <strong class="highlight-blue">
+        Generalizable and Unsupervised Learning:
+      </strong>
+      Developing universal anomaly detection models, automated
+      unsupervised learning algorithms, and robust representation
+      learning methods with limited or no supervision.
+    </li>
+
+    <li>
+      <strong class="highlight-blue">
+        Structural Learning and Data Modeling:
+      </strong>
+      Advancing graph representation learning, graph distances
+      and kernels, clustering, manifold learning, and robust
+      matrix and tensor methods.
+    </li>
+
+    <li>
+      <strong class="highlight-blue">
+        Reliable LLMs, AI Agents, and Data-Centric AI:
+      </strong>
+      Developing principled methods for hallucination detection,
+      LLM behavioral analysis, agent memory, data valuation,
+      and data quality assessment.
+    </li>
+
+    <li>
+      <strong class="highlight-green">
+        AI for Advanced Manufacturing:
+      </strong>
+      Translating machine learning advances into semiconductor
+      manufacturing, wafer overlay prediction, industrial anomaly
+      detection, process monitoring, and fault diagnosis.
+    </li>
+
+    <li>
+      <strong class="highlight-green">
+        AI for Healthcare:
+      </strong>
+      Developing machine learning methods for EEG analysis,
+      brain disorder detection, biomedical data modeling,
+      and intelligent healthcare systems.
+    </li>
+  </ul>
+
+  <p>
+    My research has also led to
+    <strong class="highlight-green">
+      four granted invention patents
+    </strong>,
+    with four additional invention patent applications,
+    reflecting ongoing efforts to translate methodological
+    advances into practical technologies.
+  </p>
+</section>
+
+<!-- Research Funding -->
+<section>
+  <h2>Research Funding</h2>
+
+  <ul class="clean-list">
+    <li>
+      <strong class="highlight-green">
+        National Natural Science Foundation of China (NSFC)
+      </strong>
+      — General Program, Principal Investigator
+    </li>
+    <li>
+      <strong class="highlight-green">
+        National Natural Science Foundation of China (NSFC)
+      </strong>
+      — Young Scientists Fund, Principal Investigator
+    </li>
+    <li>
+      Guangdong Provincial Natural Science Foundation
+      — General Program, Principal Investigator
+    </li>
+  </ul>
+</section>
+
+<!-- Tutorials and Workshops -->
+<section>
+  <h2>Tutorials, Workshops and Invited Activities</h2>
+
+  <ul class="clean-list">
+    {% for a in site.data.activities %}
+      <li>
+        {{ a.citation }}
+        {% if a.url and a.url != "" %}
+          <a href="{{ a.url }}">Website ↗</a>
+        {% endif %}
+      </li>
+    {% endfor %}
+  </ul>
+</section>
+
+<!-- Collaboration -->
+<section class="join-band">
+  <div>
+    <h2>Research Collaboration</h2>
+    <p>
+      I welcome academic and industry collaborations in machine
+      learning, trustworthy AI, data science, advanced manufacturing,
+      and healthcare.
+    </p>
+  </div>
+  <a class="button primary" href="{{ '/contact/' | relative_url }}">
+    Get in touch →
+  </a>
+</section>
